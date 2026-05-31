@@ -24,3 +24,7 @@ docs/SUBMISSION_PACK.md
 
 # Solution architecture PDF — local-only artefact, generator stays in repo
 docs/Heed-Solution-Architecture.pdf
+
+# Cosmos backup created by scripts/migrate_cosmos_to_free_tier.py — contains
+# real user data, never commit
+cosmos_backup/
